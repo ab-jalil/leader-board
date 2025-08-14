@@ -1,0 +1,37 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #E5E5E5;
+}
+.container-j{
+    max-width: 870px;
+    margin: auto;
+}
+.nav-profile{
+    height: 50px;
+    width: 50px;
+}
+.player-section{
+    background-color: #fff;
+    padding: 33px;
+    margin-top: 36px;
+    border-radius: 5px;
+}
+.player-group{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+}
+.player{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.player>img{
+    height: 60px;
+    width: 60px;
+}

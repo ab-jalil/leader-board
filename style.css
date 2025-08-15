@@ -14,7 +14,7 @@ body{
     height: 50px;
     width: 50px;
 }
-.player-section{
+.hero-section, .course{
     background-color: #fff;
     padding: 33px;
     margin-top: 36px;
@@ -26,12 +26,121 @@ body{
     grid-template-columns: auto auto auto;
     gap: 20px;
 }
+h1{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #562EFF;
+}
 .player{
     display: flex;
     align-items: center;
     gap: 20px;
 }
+.player>p{
+    margin-top: 20px;
+}
 .player>img{
     height: 60px;
     width: 60px;
 }
+.underline{
+    margin-top: 40px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 1px;
+    width: 80%;
+    background-color: #ddd;
+}
+
+/* Blog CSS Start  */
+.blog-wrap{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: auto auto;
+    row-gap: 26px;
+    column-gap: 46px;
+}
+.blog{
+    display: flex;
+    gap: 16px;
+}
+.blog-content>h2{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    color: black;
+}
+.blog-left-img>img{
+    width: 170px ;
+}
+.blog-content{
+    padding-top: 10px;
+    padding-right: 40px;
+    width: 200px;
+}
+.blog-content>p{
+    color: #ddd;
+}
+.highlight{
+    color: #562EFF;
+}
+
+/* Course CSS Start  */
+.course-wrap{
+    margin-top: 20px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: auto auto auto;
+}
+.course-item{
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+}
+.course-item>img{
+    width: 224px;
+}
+.course-heading{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 18px;
+}
+.course-owner{    margin-top: -20px;
+    color: red;
+    font-size: 14px;
+}
+.course-buttom{
+    margin-top: -20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.star{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.star>p{
+    margin-top: 15px;
+}
+.time{
+    height: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    color: red;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(250, 191, 191);
+}
+.time>img{
+    width: 20px;
+}
+.time>p{
+    margin-top: 15px;
+}
+
